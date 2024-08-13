@@ -23,9 +23,10 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * Unless otherwise stated, changes to this page **DO NOT** require maintainer approval.
 * A "maintainer" is any user who has write access to this repository.
 * You **SHOULD** seek maintainer approval for changes via one of the following means:
-   * Github issue
-   * Github discussion
    * Discord message (`#internal` channel, **NOT** direct message)
+   * Github discussion
+   * Github issue
+
 * You **MAY NOT** add, change, merge or remove categories without approval from a maintainer.
 * You **MAY NOT** modify this Rules section without approval from a maintainer.
 
