@@ -60,8 +60,8 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * You **MAY** remove any listing **IF AND ONLY IF** at least one of the following criteria are met.
 * You **MAY** remove a listing for any reason not listed here, **IF AND ONLY IF** you own the project.
 * A project that is explicitly discontinued **SHOULD** be removed. At least one of the following criteria should be met:
-    * The Github repository is archived.
-    * The owner's Github account is deleted.
+    * The public repository is archived.
+    * The user account that owns the public repository is deleted.
     * The owner has made a posting on a public page (README, blog post, Github issue, etc.) stating that they will not continue development.
 * A listing **SHOULD** be removed if the project is too out of date or no longer actively maintained.
     * The project or crate is not compatible with a version of SQLx released in the last twelve months.
