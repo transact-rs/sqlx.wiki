@@ -57,7 +57,7 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 ### Removing a Listing
 
 * You **MAY** remove any listing **IF AND ONLY IF** at least one of the following criteria are met.
-* You **MAY** remove a listing for any reason, **IF AND ONLY IF** you own the project.
+* You **MAY** remove a listing for any reason not listed here, **IF AND ONLY IF** you own the project.
 * A project that is explicitly discontinued **SHOULD** be removed. At least one of the following criteria should be met:
     * The Github repository is archived.
     * The owner's Github account is deleted.
