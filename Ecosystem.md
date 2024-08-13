@@ -66,8 +66,9 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * A listing **SHOULD** be removed if the project is too out of date or no longer actively maintained.
     * The project or crate is not compatible with a version of SQLx released in the last twelve months.
     * A crates.io release or commit to _any_ branch on a public repository has not been made in the past twelve months.
-* A listing **MAY** be removed if a reasonable person can conclude from publicly available information that there will be no further development. Examples include:
+* A listing **MAY** be removed if a reasonable person can conclude from publicly available information that there will be no further development. Examples include, but are not limited to:
     * The last public posting by the project owner was a "call for maintainers" and no new project owners have been added.
+    * The project owner has announced they are retiring from software development and there are no other maintainers.
     * It becomes known that the project owner has unfortunately passed away and there are no other maintainers.
 * If removing a listing leaves an empty category, replace the category's contents with `(Empty as of <current date>)`.
 
