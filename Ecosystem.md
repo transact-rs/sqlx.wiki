@@ -45,8 +45,8 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
       as explained above in "Changes Requiring Approval".
 * Ordering within a category is lexicographical, ignoring case.
 * You **MUST** include a relevant link:
-    * For Rust crates, use the crates.io link.
-    * For other projects, link to the Github repository.
+    * For Rust crates, include the crates.io link.
+    * For all projects, link to the public repository (on Github or otherwise).
 * The project **MUST** be **AT LEAST** six months old.
     * For Rust crates, at least six months from the first public release on crates.io.
     * For other projects, at least six months from the first public commit to the primary branch on a public repository.
