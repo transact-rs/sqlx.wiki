@@ -15,6 +15,8 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 ### All Edits
 
 * You **MUST** include an edit message, with the reason for the edit, when changing this page.
+* Any edits to this page **MUST** be made in good faith. 
+   * Bad faith edits may result in being banned from further participation on this repository.
 
 ### Changes Requiring Approval
 
