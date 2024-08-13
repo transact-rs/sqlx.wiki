@@ -82,6 +82,12 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 "[...] a relational ORM to help you build web services in Rust with the familiarity of dynamic languages."
 * Welds ([Crates.io](https://crates.io/crates/welds), [Github](https://github.com/weldsorm/welds)): "An async ORM written in rust using sqlx and/or Tiberius."
 
+## Query Builders
+
+Crates to assist with building dynamic queries for SQLx.
+
+* SeaQuery ([Crates.io](https://crates.io/crates/sea-query), [Github](https://github.com/SeaQL/sea-query)): "A dynamic query builder for MySQL, Postgres and SQLite"
+
 ## Type Integrations
 
 Crates providing additional type integrations for SQLx.
