@@ -20,7 +20,7 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 
 * Unless otherwise stated, changes to this page **DO NOT** require maintainer approval.
 * A "maintainer" is any user who has write access to this repository.
-* You **MAY** seek maintainer approval for changes via one of the following means:
+* You **SHOULD** seek maintainer approval for changes via one of the following means:
    * Github issue
    * Github discussion
    * Discord message (`#internal` channel, **NOT** direct message)
