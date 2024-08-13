@@ -38,7 +38,7 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * You **MAY** include a brief description, no more than 20 words.
 * You **MUST** use an appropriate category.
     * If an appropriate category does not exist, please discuss adding one with the maintainers 
-      as explained below in "Adding or Changing a Category".
+      as explained above in "Changes Requiring Approval".
 * Ordering within a category is lexicographical, ignoring case.
 * You **MUST** include a relevant link:
     * For Rust crates, use the crates.io link.
