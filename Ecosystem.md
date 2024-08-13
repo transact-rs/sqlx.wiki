@@ -4,7 +4,7 @@ A non-exhaustive list of open-source projects that either use SQLx or integrate 
 
 **A project being listed here does not constitute an endorsement by the SQLx developers.**
 
-## Rules
+# Rules
 
 We kindly request your help in keeping this page as up-to-date as possible.
 
@@ -36,6 +36,7 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * You **MAY** add or update a listing for any project, regardless of whether or not you are an owner.
 * You **MAY** use a stylized name (e.g. SQLx instead of `sqlx`).
 * You **MAY** include a brief description, no more than 20 words.
+    * Put the description in quotation marks (`" "`) if it originates from the project itself.
 * You **MUST** use an appropriate category.
     * If an appropriate category does not exist, please discuss adding one with the maintainers 
       as explained above in "Changes Requiring Approval".
@@ -68,3 +69,49 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 * If removing a listing leaves an empty category, replace the category's contents with `(Empty as of <current date>)`.
 
 </details>
+
+# Categories
+
+## ORMs
+
+[Object-Relational Mappers](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) built on SQLx. 
+
+[SQLx itself is not an ORM](https://github.com/launchbadge/sqlx?tab=readme-ov-file#sqlx-is-not-an-orm) and does not intend to be. If you prefer a more object-oriented style of database access, you might be interested in one of these crates:
+
+* SeaORM ([Crates.io](https://crates.io/crates/sea-orm), [Github](https://github.com/SeaQL/sea-orm)): 
+"[...] a relational ORM to help you build web services in Rust with the familiarity of dynamic languages."
+* Welds ([Crates.io](https://crates.io/crates/welds), [Github](https://github.com/weldsorm/welds)): "An async ORM written in rust using sqlx and/or Tiberius."
+
+## Type Integrations
+
+Crates providing additional type integrations for SQLx.
+
+* GeoZero ([Crates.io](https://crates.io/crates/geozero), [Github](https://github.com/georust/geozero)): "Zero-Copy reading and writing of geospatial data."
+
+## Connection Poolers
+
+Alternative connection pooler implementations (vs `sqlx::Pool`) that integrate with SQLx.
+
+(Empty as of 2024/08/13)
+
+## Migrations
+
+Alternative support for migrations (vs `sqlx::migrate!()`) that integrate with SQLx.
+
+(Empty as of 2024/08/13)
+
+## Web Development
+
+Crates that integrate with SQLx to aid development of web backends or frontends.
+
+* `tower-sessions-sqlx-store` ([Crates.io](https://crates.io/crates/tower-sessions-sqlx-store), [Github](https://github.com/maxcountryman/tower-sessions-stores)): "SQLx session stores for `tower-sessions`."
+    * SQLx maintainer note (2024/08/13): hardcodes the `time` feature of SQLx. May cause issues when using the query macros with `chrono`:  
+      https://github.com/launchbadge/sqlx/issues/3412#issuecomment-2277377597
+* SQLpage ([Crates.io](https://crates.io/crates/sqlpage), [Github](https://github.com/lovasoa/SQLpage)): 
+  "A SQL-only web application framework." Built on `sqlx-oldapi`.
+
+## Forks
+
+Known forks of SQLx. These may not have compatible APIs and are not associated with the SQLx developers.
+
+* `sqlx-oldapi` ([Crates.io](https://crates.io/crates/sqlx-oldapi), [Github](https://crates.io/crates/sqlx-oldapi)): a fork of SQLx 0.6.
