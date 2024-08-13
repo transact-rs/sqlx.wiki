@@ -110,11 +110,11 @@ Alternative support for migrations (vs `sqlx::migrate!()`) that integrate with S
 
 Crates that integrate with SQLx to aid development of web backends or frontends.
 
+* SQLpage ([Crates.io](https://crates.io/crates/sqlpage), [Github](https://github.com/lovasoa/SQLpage)): 
+  "A SQL-only web application framework." Built on `sqlx-oldapi`.
 * `tower-sessions-sqlx-store` ([Crates.io](https://crates.io/crates/tower-sessions-sqlx-store), [Github](https://github.com/maxcountryman/tower-sessions-stores)): "SQLx session stores for `tower-sessions`."
     * SQLx maintainer note (2024/08/13): hardcodes the `time` feature of SQLx. May cause issues when using the query macros with `chrono`:  
       https://github.com/launchbadge/sqlx/issues/3412#issuecomment-2277377597
-* SQLpage ([Crates.io](https://crates.io/crates/sqlpage), [Github](https://github.com/lovasoa/SQLpage)): 
-  "A SQL-only web application framework." Built on `sqlx-oldapi`.
 
 ## Forks
 
