@@ -97,6 +97,7 @@ Crates to assist with building dynamic queries for SQLx.
 Crates providing additional type integrations for SQLx.
 
 * GeoZero ([Crates.io](https://crates.io/crates/geozero), [Github](https://github.com/georust/geozero)): "Zero-Copy reading and writing of geospatial data."
+* `jiff-sqlx` ([Crates.io](https://crates.io/crates/jiff-sqlx), [Github](https://github.com/BurntSushi/jiff)): SQLx integration for `jiff`.
 
 ## Connection Poolers
 
