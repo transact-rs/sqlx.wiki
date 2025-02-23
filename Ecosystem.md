@@ -99,6 +99,12 @@ Crates providing additional type integrations for SQLx.
 * GeoZero ([Crates.io](https://crates.io/crates/geozero), [Github](https://github.com/georust/geozero)): "Zero-Copy reading and writing of geospatial data."
 * `jiff-sqlx` ([Crates.io](https://crates.io/crates/jiff-sqlx), [Github](https://github.com/BurntSushi/jiff)): SQLx integration for `jiff`.
 
+## Third-Party Drivers
+
+SQLx drivers for databases maintained by third-parties. These are not associated with the SQLx Developers and bug reports for these drivers will not be accepted on the SQLx repository.
+
+* `sqlx-exasol` ([Crates.io](https://crates.io/crates/sqlx-exasol), [Github](https://github.com/bobozaur/sqlx-exasol)): support for Exasol with SQLx.
+
 ## Connection Poolers
 
 Alternative connection pooler implementations (vs `sqlx::Pool`) that integrate with SQLx.
