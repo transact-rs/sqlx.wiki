@@ -82,10 +82,10 @@ To avoid ambiguities or conflicts, please adhere to the following rules when upd
 
 [SQLx itself is not an ORM](https://github.com/launchbadge/sqlx?tab=readme-ov-file#sqlx-is-not-an-orm) and does not intend to be. If you prefer a more object-oriented style of database access, you might be interested in one of these crates:
 
+* es-entity ([Crates.io](https://crates.io/crates/es-entity), [Github](https://github.com/galoymoney/es-entity)): "An Event Sourcing Entity Framework for Rust"
 * SeaORM ([Crates.io](https://crates.io/crates/sea-orm), [Github](https://github.com/SeaQL/sea-orm)): 
 "[...] a relational ORM to help you build web services in Rust with the familiarity of dynamic languages."
 * Welds ([Crates.io](https://crates.io/crates/welds), [Github](https://github.com/weldsorm/welds)): "An async ORM written in rust using sqlx and/or Tiberius."
-* es-entity ([Crates.io](https://crates.io/crates/es-entity), [Github](https://github.com/galoymoney/es-entity)): "An Event Sourcing Entity Framework for Rust"
 
 
 ## Query Builders
