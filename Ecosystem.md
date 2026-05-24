@@ -117,6 +117,8 @@ Alternative connection pooler implementations (vs `sqlx::Pool`) that integrate w
 
 Alternative support for migrations (vs `sqlx::migrate!()`) that integrate with SQLx.
 
+* `diesel-guard` ([Crates.io](https://crates.io/crates/diesel-guard), [Github](https://github.com/ayarotsky/diesel-guard)): Linter for dangerous Postgres migration patterns in Diesel and SQLx.
+
 (Empty as of 2024/08/13)
 
 ## Web Development
