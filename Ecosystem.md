@@ -119,8 +119,6 @@ Alternative support for migrations (vs `sqlx::migrate!()`) that integrate with S
 
 * `diesel-guard` ([Crates.io](https://crates.io/crates/diesel-guard), [Github](https://github.com/ayarotsky/diesel-guard)): Linter for dangerous Postgres migration patterns in Diesel and SQLx.
 
-(Empty as of 2024/08/13)
-
 ## Web Development
 
 Crates that integrate with SQLx to aid development of web backends or frontends.
